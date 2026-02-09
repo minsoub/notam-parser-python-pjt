@@ -1,0 +1,50 @@
+issueDateTime	080854
+location	RKSI
+notamNumber	A0032/26
+type	NOTAMN
+qualifiedCode	RKRR/QFAXX/IV/NBO/A/000/999/3728N12626E005
+startDateTime	2601081600
+endDateTime	PERM
+scope	A
+purpose	NBO
+traffic	IV
+upperLimit	999
+lowerLimit	000
+centerCoordinate	3728N12626E
+radius	005
+boundBoxCoordinates	
+notamDescript	ENG ICE SHEDDING : PILOTS ARE REQUIRED TO REP TO ATC FOR ICE SHEDDING. EXP ASSIGNMENT OF AN AREA ON TWY B OR N DEPENDENT ON DEP RWY  APPLICABLE ONLY TO ACFT A320NEO FAMILY TYPE AND A220. ICE SHEDDING FOR ALL ACFT EXC A320NEO FAMILY TYPE AND A220 SHALL BE  PERFORMED ON DEP RWY WITH THE APPROVAL OF ATC)
+
+issueDateTime	120724
+location	RKSI
+notamNumber	A1654/25
+type	NOTAMN
+qualifiedCode	RKRR/QPIXX/I/NBO/A/000/999/3728N12626E060
+startDateTime	2512151600
+endDateTime	PERM
+scope	A
+purpose	NBO
+traffic	I
+upperLimit	999
+lowerLimit	000
+centerCoordinate	3728N12626E
+radius	060
+boundBoxCoordinates	
+notamDescript	REF AIP SUP 73/24 :   1. RECAT PROCEDURE WILL BE USED WI SEOUL TMA(RKSI, RKSS)   2. RECAT WAKE TURB MNM BASED ON GROUPING OF TYP INTO SEVEN  GROUPS(A TO
+
+issueDateTime	050018
+location	RKSI
+notamNumber	A1614/25
+type	NOTAMN
+qualifiedCode	RKRR/QMXLC/IV/BO/A/000/999/3728N12626E005
+startDateTime	2512050100
+endDateTime	2603041500
+scope	A
+purpose	BO
+traffic	IV
+upperLimit	999
+lowerLimit	000
+centerCoordinate	3728N12626E
+radius	005
+boundBoxCoordinates	
+notamDescript	TWY M21 CLSD DUE TO WIP)
